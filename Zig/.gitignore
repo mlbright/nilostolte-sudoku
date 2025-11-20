@@ -1,0 +1,3 @@
+sudoku
+zig-out/
+.zig-cache/
